@@ -1,0 +1,34 @@
+# Experiment artifacts
+/work_dirs/
+/outputs/
+/checkpoints/
+/logs/
+/runs/
+/wandb/
+/configs/generated/
+/example.py
+/example.json
+/example-graph.txt
+
+# Data and weights
+/data/
+/mydataset/
+/pretrained/
+*.pth
+*.pt
+*.ckpt
+
+# Local Python and editor files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+*.log
+*.tmp
+*.bak
+.env
+.env.*
+.DS_Store
